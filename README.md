@@ -13,8 +13,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # Hi there 👋
-<a href="https://github.com/Mire0726"><img alt="Hello from Mire0726" src="https://typograssy.deno.dev/api?text=%20Hi!%20I'm%20Mire0726!%20"></a>
-
 
 ## 🃏 GitHub Profile Summary Cards
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mire0726&count_private=true&theme=nord_dark)
